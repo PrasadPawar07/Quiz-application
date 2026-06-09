@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+    <div class="quiz-heading">
+        <h1>Welcome to the Quiz App</h1>
+        <p >Click the button below to start the quiz.</p>
+        <button id="start-quiz">Start Quiz</button>
+    </div>
+
+    <div class="quiz-container-parent">
+        <div class="question-container hidden">
+            <h2 class="question"></h2>
+            <ul class="options">
+                <!-- Options will be dynamically added here -->
+            </ul>
+            <button class="next-btn hidden">Next</button>
+        </div>
+        <div class="result-container hidden">
+            <h2 class="result"></h2>
+            <button class="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
